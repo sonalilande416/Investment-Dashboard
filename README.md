@@ -1,6 +1,6 @@
-# 3D Bharat Investor Dashboard
+# Investor Dashboard
 
-A Next.js frontend-only investor and corporate deal dashboard built from the 3D Bharat assignment brief. The app simulates backend behavior with local data, async services, Redux Toolkit state, charting, recommendations, and persisted investor interests.
+A Next.js frontend-only investor and corporate deal dashboard built from the assignment brief. The app simulates backend behavior with local data, async services, Redux Toolkit state, charting, recommendations, and persisted investor interests.
 
 ## Features
 
